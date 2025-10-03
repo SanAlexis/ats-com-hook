@@ -1,0 +1,17 @@
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/bin/Debug/net8.0/ATS.ComHook.Infrastructure.deps.json
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/bin/Debug/net8.0/ATS.ComHook.Infrastructure.runtimeconfig.json
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/bin/Debug/net8.0/ATS.ComHook.Infrastructure.dll
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/bin/Debug/net8.0/ATS.ComHook.Infrastructure.pdb
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/bin/Debug/net8.0/ATS.ComHook.Core.dll
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/bin/Debug/net8.0/ATS.ComHook.Core.pdb
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/obj/Debug/net8.0/ATS.ComHook.Infrastructure.csproj.AssemblyReference.cache
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/obj/Debug/net8.0/ATS.ComHook.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/obj/Debug/net8.0/ATS.ComHook.Infrastructure.AssemblyInfoInputs.cache
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/obj/Debug/net8.0/ATS.ComHook.Infrastructure.AssemblyInfo.cs
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/obj/Debug/net8.0/ATS.ComHook.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/obj/Debug/net8.0/ATS.ComH.44FFAAE6.Up2Date
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/obj/Debug/net8.0/ATS.ComHook.Infrastructure.dll
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/obj/Debug/net8.0/refint/ATS.ComHook.Infrastructure.dll
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/obj/Debug/net8.0/ATS.ComHook.Infrastructure.pdb
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/obj/Debug/net8.0/ATS.ComHook.Infrastructure.genruntimeconfig.cache
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/obj/Debug/net8.0/ref/ATS.ComHook.Infrastructure.dll

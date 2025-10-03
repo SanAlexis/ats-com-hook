@@ -1,0 +1,168 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/ATS.ComHook.Infrastructure.csproj": {}
+  },
+  "projects": {
+    "/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Core/ATS.ComHook.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Core/ATS.ComHook.Core.csproj",
+        "projectName": "ATS.ComHook.Core",
+        "projectPath": "/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Core/ATS.ComHook.Core.csproj",
+        "packagesPath": "/Users/alexis.chifor/.nuget/packages/",
+        "outputPath": "/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/alexis.chifor/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/ATS.ComHook.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/ATS.ComHook.Infrastructure.csproj",
+        "projectName": "ATS.ComHook.Infrastructure",
+        "projectPath": "/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/ATS.ComHook.Infrastructure.csproj",
+        "packagesPath": "/Users/alexis.chifor/.nuget/packages/",
+        "outputPath": "/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/alexis.chifor/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Core/ATS.ComHook.Core.csproj": {
+                "projectPath": "/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Core/ATS.ComHook.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "target": "Package",
+              "version": "[8.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "target": "Package",
+              "version": "[8.0.10, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.20, 8.0.20]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

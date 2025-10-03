@@ -1,0 +1,11 @@
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Core/bin/Debug/net8.0/ATS.ComHook.Core.deps.json
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Core/bin/Debug/net8.0/ATS.ComHook.Core.dll
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Core/bin/Debug/net8.0/ATS.ComHook.Core.pdb
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Core/obj/Debug/net8.0/ATS.ComHook.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Core/obj/Debug/net8.0/ATS.ComHook.Core.AssemblyInfoInputs.cache
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Core/obj/Debug/net8.0/ATS.ComHook.Core.AssemblyInfo.cs
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Core/obj/Debug/net8.0/ATS.ComHook.Core.csproj.CoreCompileInputs.cache
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Core/obj/Debug/net8.0/ATS.ComHook.Core.dll
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Core/obj/Debug/net8.0/refint/ATS.ComHook.Core.dll
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Core/obj/Debug/net8.0/ATS.ComHook.Core.pdb
+/Users/alexis.chifor/NYX-EI/Dev/ATS/ats-com-hook/src/ATS.ComHook.Core/obj/Debug/net8.0/ref/ATS.ComHook.Core.dll

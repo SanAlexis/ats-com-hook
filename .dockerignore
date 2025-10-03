@@ -1,0 +1,36 @@
+# Fichiers et dossiers à ignorer par Docker
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+*.log
+.git/
+.gitignore
+README.md
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Fichiers de configuration locaux
+appsettings.Development.json
+appsettings.Local.json
+
+# Données et volumes
+data/
+logs/
+
+# Tests et coverage
+TestResults/
+coverage/
+*.trx
+
+# Packages NuGet
+*.nupkg
+*.snupkg
+
+# Fichiers temporaires
+temp/
+tmp/
